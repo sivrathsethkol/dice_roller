@@ -13,7 +13,7 @@
         for(let  i = 0; i < amount; i++ ){
         const  amounts = Math.floor(Math.random()* 6) + 1;
             arr.push(amounts)
-            img.push(`<img src="../picture/dice${amounts}.webp">`)
+            img.push(`<img src="picture/dice${amounts}.webp">`)
         }
         result.textContent = `dice: ${arr.join(", ")}`
         imgs.innerHTML = img.join("")
