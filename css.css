@@ -1,0 +1,37 @@
+body{
+    background-color: grey;
+}
+h1{
+    text-align: center;
+}
+#idk{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+}
+#idk #submit{
+    border-radius: 7px;
+    color: rgb(78, 77, 77);
+    background-color: rgb(190, 238, 119);
+}
+#idk #input{
+    background-color: rgb(186, 200, 181);
+    border-radius: 7px;
+}
+#img {
+    display: flex;
+    flex-wrap: wrap;      
+    align-items: center;
+    justify-content: center;
+    gap: 10px;            
+    max-width: 100%;
+    margin-top: 16px;
+}
+
+#img img {
+    width: 70px;           
+    height: auto;           
+    object-fit: contain;    
+}
